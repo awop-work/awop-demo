@@ -1,0 +1,18 @@
+{
+  "project": {
+    "id": "demo-project",
+    "name": "AWOP Demo Project",
+    "baseBranch": "main",
+    "automaticCommit": true,
+    "automaticPush": true,
+    "draftPullRequest": true
+  },
+  "members": [
+    { "id": "demo-owner", "name": "Demo Owner", "role": "OWNER" },
+    { "id": "demo-worker", "name": "Demo Worker", "role": "MEMBER" }
+  ],
+  "map": {
+    "version": 0
+  },
+  "tasks": []
+}

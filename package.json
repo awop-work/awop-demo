@@ -1,0 +1,29 @@
+{
+  "name": "awop-demo-project",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push",
+    "db:seed": "node --experimental-strip-types prisma/seed.ts",
+    "db:check-analysis": "node --experimental-strip-types scripts/check-analysis.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "6.8.2",
+    "next": "16.3.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "24.2.0",
+    "@types/react": "19.0.10",
+    "prisma": "6.8.2",
+    "typescript": "5.8.3"
+  },
+  "prisma": {
+    "seed": "node --experimental-strip-types prisma/seed.ts"
+  }
+}
